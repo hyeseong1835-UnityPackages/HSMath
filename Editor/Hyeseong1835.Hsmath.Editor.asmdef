@@ -1,0 +1,10 @@
+{
+    "name": "Hyeseong1835.Hsmath.Editor",
+    "references": [
+      "Hyeseong1835.Hsmath"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": []
+}
